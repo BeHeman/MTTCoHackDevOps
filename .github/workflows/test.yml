@@ -8,3 +8,9 @@ jobs:
     steps:
       - name: Say Hello
         run: echo "Hello to the GH-900 Session"
+
+      - name: Checkout
+        uses: actions/checkout@v6
+
+      - name: Inspect Files
+        run: ls -la
