@@ -1,0 +1,10 @@
+name: test-workflow
+
+on: push
+
+jobs:
+  test-job:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Say Hello
+        run: echo "Hello to the GH-900 Session"
